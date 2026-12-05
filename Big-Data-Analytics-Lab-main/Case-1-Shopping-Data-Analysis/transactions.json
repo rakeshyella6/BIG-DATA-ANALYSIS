@@ -1,0 +1,34 @@
+[
+  {
+    "transaction_id": "TXN1001",
+    "customer_id": "C001",
+    "product": "Wireless Headphones",
+    "amount": 4500,
+    "status": "SUCCESS",
+    "date": "2026-09-15"
+  },
+  {
+    "transaction_id": "TXN1002",
+    "customer_id": "C002",
+    "product": "Mechanical Keyboard",
+    "amount": 3295,
+    "status": "SUCCESS",
+    "date": "2026-09-16"
+  },
+  {
+    "transaction_id": "TXN1003",
+    "customer_id": "C003",
+    "product": "Smart Watch",
+    "amount": 5499,
+    "status": "FAILED",
+    "date": "2026-09-17"
+  },
+  {
+    "transaction_id": "TXN1004",
+    "customer_id": "C005",
+    "product": "Laptop Backpack",
+    "amount": 2500,
+    "status": "SUCCESS",
+    "date": "2026-09-18"
+  }
+]

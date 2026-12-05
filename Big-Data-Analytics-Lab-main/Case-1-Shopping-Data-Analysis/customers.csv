@@ -1,0 +1,7 @@
+customer_id,name,city,membership_tier,email
+C001,Ananya Sharma,Bengaluru,Gold,ananya.sharma@example.com
+C002,Rahul Verma,Mumbai,Silver,rahul.verma@example.com
+C003,Meera Nair,Chennai,Gold,meera.nair@example.com
+C004,Arjun Rao,Hyderabad,Standard,arjun.rao@example.com
+C005,Sneha Iyer,Pune,Silver,sneha.iyer@example.com
+C006,Kiran Patel,Ahmedabad,Standard,kiran.patel@example.com
